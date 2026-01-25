@@ -21,6 +21,22 @@ Automated job scraper that monitors Greenhouse and Lever job boards for drone in
 | AeroVironment | Greenhouse | Tactical UAS |
 | Zipline | Lever | Delivery drones |
 | Wing | Lever | Delivery drones |
+| Neros Technologies | Greenhouse | Defense/FPV drones |
+| Pivotal | Lever | VTOL aircraft |
+| AEVEX Aerospace | Greenhouse | ISR/Defense aerospace |
+
+### Companies Not Using Greenhouse/Lever
+
+These companies use custom job portals and require manual checking:
+
+- [Red Cat / Teal Drones](https://tealdrones.com/careers/)
+- [Brinc Drones](https://brincdrones.com/work-at-brinc/)
+- [Insitu (Boeing)](https://insitu.wd1.myworkdayjobs.com/Careers)
+- [Unusual Machines](https://www.unusualmachines.com/careers)
+- [Silent Falcon UAS](https://silentfalconuas.com/jobs)
+- [Lockheed Martin](https://www.lockheedmartinjobs.com/search-jobs)
+- [Northrop Grumman](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site)
+- [General Dynamics](https://www.gd.com/careers/job-search)
 
 ## Quick Start
 
