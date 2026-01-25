@@ -34,6 +34,8 @@ COMPANIES = [
     {"name": "Zipline", "platform": "lever", "board_id": "flyzipline"},
     {"name": "Wing", "platform": "lever", "board_id": "wing"},
     {"name": "Neros Technologies", "platform": "greenhouse", "board_id": "nerostechnologies"},
+    {"name": "Pivotal", "platform": "lever", "board_id": "pivotal"},
+    {"name": "AEVEX Aerospace", "platform": "greenhouse", "board_id": "aevexaerospace"},
 ]
 
 # Companies that don't use Greenhouse/Lever (for reference):
@@ -41,6 +43,10 @@ COMPANIES = [
 # - Brinc Drones: https://brincdrones.com/work-at-brinc/
 # - Insitu (Boeing): https://insitu.wd1.myworkdayjobs.com/Careers
 # - Unusual Machines: https://www.unusualmachines.com/careers
+# - Silent Falcon UAS: https://silentfalconuas.com/jobs
+# - Lockheed Martin: https://www.lockheedmartinjobs.com/search-jobs
+# - Northrop Grumman: https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site
+# - General Dynamics: https://www.gd.com/careers/job-search
 
 # File to store seen job IDs
 SEEN_JOBS_FILE = os.getenv("SEEN_JOBS_FILE", "data/seen_jobs.json")
