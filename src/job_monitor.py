@@ -16,7 +16,7 @@ from src.config import (
     TELEGRAM_BOT_TOKEN,
     TELEGRAM_CHAT_ID,
 )
-from src.scrapers import GreenhouseScraper, LeverScraper
+from src.scrapers import GreenhouseScraper, JobviteScraper, LeverScraper
 from src.scrapers.base import Job
 from src.notifications import TelegramNotifier
 
@@ -41,6 +41,7 @@ def save_seen_jobs(filepath: str, job_ids: set[str]) -> None:
 def fetch_all_jobs() -> list[Job]:
     """Fetch jobs from all configured companies."""
     greenhouse = GreenhouseScraper()
+    jobvite = JobviteScraper()
     lever = LeverScraper()
 
     all_jobs = []
@@ -50,6 +51,8 @@ def fetch_all_jobs() -> list[Job]:
 
         if company["platform"] == "greenhouse":
             jobs = greenhouse.fetch_jobs(company["board_id"], company["name"])
+        elif company["platform"] == "jobvite":
+            jobs = jobvite.fetch_jobs(company["board_id"], company["name"])
         elif company["platform"] == "lever":
             jobs = lever.fetch_jobs(company["board_id"], company["name"])
         else:

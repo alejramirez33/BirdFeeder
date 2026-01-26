@@ -1,6 +1,6 @@
 # BirdFeeder - Drone Industry Job Monitor
 
-Automated job scraper that monitors Greenhouse and Lever job boards for drone industry positions and sends alerts via Telegram when new jobs match your keywords.
+Automated job scraper that monitors Greenhouse, Lever, and Jobvite job boards for drone industry positions and sends alerts via Telegram when new jobs match your keywords.
 
 ## Features
 
@@ -24,6 +24,9 @@ Automated job scraper that monitors Greenhouse and Lever job boards for drone in
 | Neros Technologies | Greenhouse | Defense/FPV drones |
 | Pivotal | Lever | VTOL aircraft |
 | AEVEX Aerospace | Greenhouse | ISR/Defense aerospace |
+| Edge Autonomy | Jobvite* | UAS/Autonomous systems |
+
+*Requires Jobvite API credentials (see [Jobvite Configuration](#jobvite-configuration))
 
 ### Companies Not Using Greenhouse/Lever
 
@@ -59,6 +62,15 @@ In your GitHub repository, go to **Settings > Secrets and variables > Actions** 
 
 - `TELEGRAM_BOT_TOKEN` - Your bot token from BotFather
 - `TELEGRAM_CHAT_ID` - Your chat ID
+
+#### Jobvite Configuration
+
+To monitor companies using Jobvite (like Edge Autonomy), you'll need API credentials:
+
+- `JOBVITE_API_KEY` - API key from Jobvite
+- `JOBVITE_SECRET_KEY` - Secret key from Jobvite
+
+Contact the company's recruiting team or Jobvite support to request API access. Without these keys, Jobvite companies will be skipped during monitoring.
 
 ### 3. Enable GitHub Actions
 
@@ -103,12 +115,14 @@ Edit `src/config.py` to add more companies:
 COMPANIES = [
     {"name": "Company Name", "platform": "greenhouse", "board_id": "company-id"},
     {"name": "Another Co", "platform": "lever", "board_id": "another-co"},
+    {"name": "Third Co", "platform": "jobvite", "board_id": "company-id"},
 ]
 ```
 
 **Finding board IDs:**
 - Greenhouse: Look at the company's careers page URL, e.g., `boards.greenhouse.io/andurilindustries` → `andurilindustries`
 - Lever: Look at the careers page URL, e.g., `jobs.lever.co/pyka` → `pyka`
+- Jobvite: The company ID from Admin/Profile Career Site section (requires API access)
 
 ### Customizing Keywords
 
@@ -141,6 +155,7 @@ BirdFeeder/
 │   ├── scrapers/
 │   │   ├── base.py            # Base scraper class
 │   │   ├── greenhouse.py      # Greenhouse API scraper
+│   │   ├── jobvite.py         # Jobvite API scraper
 │   │   └── lever.py           # Lever API scraper
 │   └── notifications/
 │       └── telegram.py        # Telegram notification sender

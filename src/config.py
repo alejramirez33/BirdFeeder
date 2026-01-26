@@ -36,6 +36,7 @@ COMPANIES = [
     {"name": "Neros Technologies", "platform": "greenhouse", "board_id": "nerostechnologies"},
     {"name": "Pivotal", "platform": "lever", "board_id": "pivotal"},
     {"name": "AEVEX Aerospace", "platform": "greenhouse", "board_id": "aevexaerospace"},
+    {"name": "Edge Autonomy", "platform": "jobvite", "board_id": "edgeautonomy"},
 ]
 
 # Companies that don't use Greenhouse/Lever (for reference):

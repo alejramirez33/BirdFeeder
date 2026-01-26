@@ -38,6 +38,8 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          JOBVITE_API_KEY: ${{ secrets.JOBVITE_API_KEY }}
+          JOBVITE_SECRET_KEY: ${{ secrets.JOBVITE_SECRET_KEY }}
           SEEN_JOBS_FILE: data/seen_jobs.json
         run: python src/job_monitor.py
 
