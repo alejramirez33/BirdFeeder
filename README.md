@@ -37,6 +37,7 @@ These companies use custom job portals and require manual checking:
 - [Lockheed Martin](https://www.lockheedmartinjobs.com/search-jobs)
 - [Northrop Grumman](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site)
 - [General Dynamics](https://www.gd.com/careers/job-search)
+- [Launch Firestorm](https://www.launchfirestorm.com/careers)
 
 ## Quick Start
 

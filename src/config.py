@@ -47,6 +47,7 @@ COMPANIES = [
 # - Lockheed Martin: https://www.lockheedmartinjobs.com/search-jobs
 # - Northrop Grumman: https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site
 # - General Dynamics: https://www.gd.com/careers/job-search
+# - Launch Firestorm: https://www.launchfirestorm.com/careers
 
 # File to store seen job IDs
 SEEN_JOBS_FILE = os.getenv("SEEN_JOBS_FILE", "data/seen_jobs.json")
