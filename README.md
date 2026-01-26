@@ -18,7 +18,7 @@ Automated job scraper that monitors Greenhouse and Lever job boards for drone in
 | Skydio | Greenhouse | Autonomous drones |
 | Shield AI | Lever | AI-powered aircraft |
 | Pyka | Lever | Autonomous cargo aircraft |
-| Zipline | Lever | Delivery drones |
+| Zipline | Greenhouse | Delivery drones |
 | Wing | Greenhouse | Delivery drones (Alphabet) |
 | Neros Technologies | Greenhouse | Defense/FPV drones |
 | Pivotal | Lever | eVTOL aircraft |

@@ -30,7 +30,7 @@ COMPANIES = [
     {"name": "Skydio", "platform": "greenhouse", "board_id": "skydio"},
     {"name": "Shield AI", "platform": "lever", "board_id": "shieldai"},
     {"name": "Pyka", "platform": "lever", "board_id": "pyka"},
-    {"name": "Zipline", "platform": "lever", "board_id": "flyzipline"},
+    {"name": "Zipline", "platform": "greenhouse", "board_id": "flyzipline"},
     {"name": "Wing", "platform": "greenhouse", "board_id": "wing"},
     {"name": "Neros Technologies", "platform": "greenhouse", "board_id": "nerostechnologies"},
     {"name": "Pivotal", "platform": "lever", "board_id": "pivotal"},
