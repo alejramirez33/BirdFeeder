@@ -4,7 +4,7 @@ Automated job scraper that monitors Greenhouse and Lever job boards for drone in
 
 ## Features
 
-- Scrapes job boards from major drone companies (Anduril, Skydio, Shield AI, Pyka, AeroVironment, etc.)
+- Scrapes job boards from major drone companies (Anduril, Skydio, Shield AI, Pyka, Wing, etc.)
 - Keyword-based filtering (drone, FPV, UAS, mesh, MANET, tactical, etc.)
 - Telegram notifications for new matching jobs
 - GitHub Actions for free automated monitoring (runs every 6 hours)
@@ -16,19 +16,19 @@ Automated job scraper that monitors Greenhouse and Lever job boards for drone in
 |---------|----------|------------|
 | Anduril | Greenhouse | Defense drones |
 | Skydio | Greenhouse | Autonomous drones |
-| Shield AI | Greenhouse | AI-powered aircraft |
+| Shield AI | Lever | AI-powered aircraft |
 | Pyka | Lever | Autonomous cargo aircraft |
-| AeroVironment | Greenhouse | Tactical UAS |
 | Zipline | Lever | Delivery drones |
-| Wing | Lever | Delivery drones |
+| Wing | Greenhouse | Delivery drones (Alphabet) |
 | Neros Technologies | Greenhouse | Defense/FPV drones |
-| Pivotal | Lever | VTOL aircraft |
+| Pivotal | Lever | eVTOL aircraft |
 | AEVEX Aerospace | Greenhouse | ISR/Defense aerospace |
 
 ### Companies Not Using Greenhouse/Lever
 
 These companies use custom job portals and require manual checking:
 
+- [AeroVironment](https://avinc.dejobs.org/jobs/)
 - [Red Cat / Teal Drones](https://tealdrones.com/careers/)
 - [Brinc Drones](https://brincdrones.com/work-at-brinc/)
 - [Insitu (Boeing)](https://insitu.wd1.myworkdayjobs.com/Careers)

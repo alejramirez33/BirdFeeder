@@ -28,17 +28,17 @@ KEYWORDS = [
 COMPANIES = [
     {"name": "Anduril", "platform": "greenhouse", "board_id": "andurilindustries"},
     {"name": "Skydio", "platform": "greenhouse", "board_id": "skydio"},
-    {"name": "Shield AI", "platform": "greenhouse", "board_id": "shieldai"},
+    {"name": "Shield AI", "platform": "lever", "board_id": "shieldai"},
     {"name": "Pyka", "platform": "lever", "board_id": "pyka"},
-    {"name": "AeroVironment", "platform": "greenhouse", "board_id": "aaborncareers"},
     {"name": "Zipline", "platform": "lever", "board_id": "flyzipline"},
-    {"name": "Wing", "platform": "lever", "board_id": "wing"},
+    {"name": "Wing", "platform": "greenhouse", "board_id": "wing"},
     {"name": "Neros Technologies", "platform": "greenhouse", "board_id": "nerostechnologies"},
     {"name": "Pivotal", "platform": "lever", "board_id": "pivotal"},
     {"name": "AEVEX Aerospace", "platform": "greenhouse", "board_id": "aevexaerospace"},
 ]
 
 # Companies that don't use Greenhouse/Lever (for reference):
+# - AeroVironment: https://avinc.dejobs.org/jobs/
 # - Red Cat / Teal Drones: https://tealdrones.com/careers/
 # - Brinc Drones: https://brincdrones.com/work-at-brinc/
 # - Insitu (Boeing): https://insitu.wd1.myworkdayjobs.com/Careers
