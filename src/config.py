@@ -25,6 +25,16 @@ KEYWORDS = [
 
 # Companies to monitor
 # Format: {"name": str, "platform": "greenhouse"|"lever", "board_id": str}
+# Career page URLs for reference:
+#   - Anduril: https://www.anduril.com/careers
+#   - Skydio: https://www.skydio.com/careers#job-listing
+#   - Shield AI: https://jobs.lever.co/shieldai
+#   - Pyka: https://jobs.lever.co/pyka
+#   - Zipline: https://www.zipline.com/careers/open-roles
+#   - Wing: https://wing.com/careers#job-list
+#   - Neros: https://job-boards.greenhouse.io/nerostechnologies
+#   - Pivotal: https://jobs.lever.co/pivotal
+#   - AEVEX: https://job-boards.greenhouse.io/aevexaerospace
 COMPANIES = [
     {"name": "Anduril", "platform": "greenhouse", "board_id": "andurilindustries"},
     {"name": "Skydio", "platform": "greenhouse", "board_id": "skydio"},
